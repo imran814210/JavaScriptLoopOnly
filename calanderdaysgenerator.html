@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calendar Generator</title>
+</head>
+<body>
+  <h2>📆 Days of September</h2>
+  <div id="calendar"></div>
+
+  <script>
+    let html = "<div style='display:flex;flex-wrap:wrap;width:210px;'>";
+
+    for (let day = 1; day <= 30; day++) {
+      html += `<div style="width:30px;height:30px;border:1px solid #000;text-align:center;line-height:30px;">${day}</div>`;
+    }
+
+    html += "</div>";
+    document.getElementById("calendar").innerHTML = html;
+  </script>
+</body>
+</html>

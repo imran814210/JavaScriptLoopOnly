@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz App</title>
+</head>
+<body>
+  <h2>Simple Quiz</h2>
+  <div id="quiz"></div>
+
+  <script>
+    const questions = [
+      { q: "2 + 2 = ?", a: "4" },
+      { q: "Capital of France?", a: "Paris" },
+      { q: "5 × 3 = ?", a: "15" }
+    ];
+
+    let quizHTML = "<ol>";
+
+    for (let i = 0; i < questions.length; i++) {
+      quizHTML += `<li>${questions[i].q}</li>`;
+    }
+
+    quizHTML += "</ol>";
+    document.getElementById("quiz").innerHTML = quizHTML;
+  </script>
+</body>
+</html>

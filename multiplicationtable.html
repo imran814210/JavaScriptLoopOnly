@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiplication Table</title>
+</head>
+<body>
+  <h2>📊 Multiplication Table Generator</h2>
+  <input type="number" id="num" placeholder="Enter a number" />
+  <button onclick="generateTable()">Generate</button>
+  <div id="table"></div>
+
+  <script>
+    function generateTable() {
+      const n = document.getElementById("num").value;
+      let result = "<ul>";
+      
+      for (let i = 1; i <= 10; i++) {
+        result += `<li>${n} × ${i} = ${n * i}</li>`;
+      }
+
+      result += "</ul>";
+      document.getElementById("table").innerHTML = result;
+    }
+  </script>
+</body>
+</html>

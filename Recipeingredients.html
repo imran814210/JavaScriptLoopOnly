@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Recipe List</title>
+</head>
+<body>
+  <h2>🍝 Spaghetti Recipe Ingredients</h2>
+  <ul id="ingredients"></ul>
+
+  <script>
+    const ingredients = ["Spaghetti", "Tomato Sauce", "Olive Oil", "Salt", "Basil"];
+
+    let listHTML = "";
+    for (let i = 0; i < ingredients.length; i++) {
+      listHTML += `<li>${ingredients[i]}</li>`;
+    }
+
+    document.getElementById("ingredients").innerHTML = listHTML;
+  </script>
+</body>
+</html>
